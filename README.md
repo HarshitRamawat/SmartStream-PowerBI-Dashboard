@@ -1,54 +1,54 @@
 # SmartStream Technologies – Power BI Analytics Dashboard
 
 ## Project Overview
-An interactive business intelligence dashboard developed using Microsoft Power BI to analyze the financial performance, operational efficiency, revenue trends, and support activities of a simulated investment banking technology company.
+A four-page Microsoft Power BI dashboard that analyzes revenue, costs, reconciliation performance, support tickets and workforce data for a reconciliation and data management software company.
 
-The project uses synthetic investment banking data to demonstrate practical data analytics and business intelligence skills.
+The scenario is based on SmartStream Technologies. All data is synthetic, and the project was built to practise data analytics and business intelligence skills.
 
 ## Dashboard Pages
 
-### 1. Executive Overview
-Provides a high-level summary of business performance through key performance indicators and interactive visualizations.
+| Page | What it covers |
+|---|---|
+| Executive Overview | Revenue, gross profit, clients, contract value, transaction value, SLA and operations health |
+| Finance & Revenue | Revenue and expense trends, gross margin, payment status and outstanding payments |
+| Operations | Reconciliation runs, match rate, settlement rate and exceptions |
+| Support & HR | Support tickets, resolution time and employee distribution |
 
-### 2. Finance & Revenue
-Analyzes revenue performance, profitability, financial trends, and service costs.
+## Dataset
+Synthetic, India-focused data with amounts reported in INR. About **4.63 lakh rows** across 10 data tables, plus a date table.
 
-### 3. Operations
-Focuses on operational performance, reconciliation activities, and matching efficiency.
+| Table | Rows |
+|---|---:|
+| transactions | 320,000 |
+| reconciliation_runs | 70,000 |
+| reconciliation_exceptions | 30,000 |
+| accounts | 15,000 |
+| billing_records | 12,000 |
+| support_tickets | 8,000 |
+| client_contracts | 5,000 |
+| clients | 2,200 |
+| employees | 1,200 |
+| services | 8 |
 
-### 4. Support & HR
-Provides insights into support activities and workforce-related performance.
+Billing data covers June 2019 to August 2026. Client and employee records are fictional.
 
-## Tools & Technologies
-- Microsoft Power BI
-- Power Query
-- DAX (Data Analysis Expressions)
-- Data Modeling
-- Data Visualization
-- Interactive Dashboards
+## Data Model
+- Clients → Contracts → Billing records
+- Clients → Accounts → Transactions and Reconciliation runs
+- Reconciliation runs → Exceptions
+- Clients, Services and Employees → Support tickets
+- Services → Contracts and Reconciliation runs
+- A date table for time-based analysis
 
-## Dataset Information
-- Synthetic investment banking business data.
-- Approximately 270,000–280,000 records.
-- Seven interconnected tables.
-- India-focused financial reporting (2022–2026).
-- Sample banking clients include CitiBank, JPMorgan Chase, and Deutsche Bank.
-
-## Key Features
-- Four interactive dashboard pages.
-- KPI cards and business performance indicators.
-- Financial and operational analysis.
-- Interactive filtering and data exploration.
-- Business-focused data visualization.
+## Tools and Techniques
+- **Power Query:** CSV import, header promotion and data types
+- **DAX:** KPIs, ratios and time intelligence
+- **Data modeling:** related tables with one-to-many relationships
+- **Report design:** KPI cards, charts, slicers, page navigation and reset-filter bookmarks
 
 ## Project Files
-- `.pbix` – Complete Power BI dashboard.
-- `Screenshots/` – Dashboard page previews.
+- `.pbix` – Power BI dashboard
+- `Screenshots/` – dashboard page previews
 
 ## Disclaimer
-This project uses synthetic data and is developed for educational and portfolio purposes. It is not affiliated with or endorsed by SmartStream Technologies or any of the banking institutions mentioned.
-
-## Author
-Harshit Sadh
-
-[GitHub Profile](https://github.com/HarshitRamawat)
+This project uses synthetic data for educational and portfolio purposes. It is not affiliated with or endorsed by SmartStream Technologies.
